@@ -53,3 +53,26 @@ var details = client.GetInboxDocument(new GetInboxDocument()
 // Print the documents contents
 Console.WriteLine(details.Payload);
 ```
+
+Get Inbox Document Status (details)
+-----------
+```
+var status = client.GetInboxDocumentStatus(new GetInboxDocumentStatus()
+{
+    ExternalId = doc.ExternalId
+});
+            
+Console.WriteLine("Status {0} with status code {1} set by user: {2}", 
+                     status.Status, status.StatusCode, status.StatusSetByUserName);
+```
+
+Set Inbox Document Status
+-----------
+Change the status
+```
+client.SetInboxDocumentStatus(new SetInboxDocumentStatus()
+{
+    ExternalId = doc.ExternalId,
+    StatusCode = details.PossibleStatuses.NextStatus.Code
+});
+```
