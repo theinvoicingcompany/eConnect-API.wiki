@@ -1,5 +1,3 @@
-Inbox
-=========
 The documents send to you, your company or a group can be retrieved in this API.
 
 Get Inbox Document
