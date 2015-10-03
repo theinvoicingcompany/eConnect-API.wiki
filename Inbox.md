@@ -1,6 +1,6 @@
 The documents send to you, your company or a group can be retrieved in this API.
 
-Get Inbox Document
+Get Inbox Document**s**
 -----------
 This example shows how to download the most last received document.
 
@@ -23,6 +23,13 @@ var page1 = client.GetInboxDocuments(new GetInboxDocumentsFromEntity()
 // Select document form page1
 var doc = page1.Documents.First();
 
+// Print the documents unique id
+Console.WriteLine(doc.ExternalId);
+```
+
+Get Inbox Documents
+-----------
+```
 // Request details
 var details = client.GetInboxDocument(new GetInboxDocument()
 {
