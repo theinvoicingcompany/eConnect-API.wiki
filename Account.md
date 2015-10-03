@@ -1,10 +1,10 @@
-EConnect API Account
+Account
 =========
 
 
 Get Account Details
 -----------
-Simpel flow demo: [GetAccountDetailsTests.cs]:(GetAccountDetailsTests.cs)
+Simpel flow demo: [GetAccountDetailsTests](https://github.com/johanschaeffer/eConnect-API/EConnectApiFlowTests/Api/Account/GetAccountDetailsTests.cs)
 
 ```cs
 var client = new EConnectClient(new EConnectClientConfigBase()
@@ -15,12 +15,12 @@ var client = new EConnectClient(new EConnectClientConfigBase()
 });
 
 var account = client.GetAccountDetails();
+
 Console.WriteLine("Account name is: {0}", account.AccountName);
 ```
 
-Available fields
---------------
-These fields are serialized to [GetAccountDetailsResponse.cs]:(/eConnectApi/Definitions/GetAccountDetailsResponse.cs)
+### Available fields
+These fields are serialized to [GetAccountDetailsResponse.cs](https://github.com/johanschaeffer/eConnectApi/Definitions/GetAccountDetailsResponse.cs)
 
 ```xml
 <GetAccountDetailsResponse>
@@ -52,3 +52,5 @@ These fields are serialized to [GetAccountDetailsResponse.cs]:(/eConnectApi/Defi
   </FinancialInfo>
 </GetAccountDetailsResponse>
 ```
+
+![logo](http://everbinding.nl/wp-content/uploads/2014/10/logo-everbinding-nl-e1414512593824.png)
