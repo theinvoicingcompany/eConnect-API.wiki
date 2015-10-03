@@ -27,19 +27,6 @@ var doc = page1.Documents.First();
 Console.WriteLine(doc.ExternalId);
 ```
 
-Get Inbox Documents
------------
-```
-// Request details
-var details = client.GetInboxDocument(new GetInboxDocument()
-{
-    ExternalId = doc.ExternalId
-});
-
-// Print the documents contents
-Console.WriteLine(details.Payload);
-```
-
 Paging
 -----------
 This example shows how to download the next batch of documents
@@ -52,4 +39,17 @@ var page2 = client.GetInboxDocuments(new GetInboxDocumentsFromEntity()
     StartRowRange = page1.StartRowRange,
     Limit = 1
 });
+```
+
+Get Inbox Document (details)
+-----------
+```
+// Request details
+var details = client.GetInboxDocument(new GetInboxDocument()
+{
+    ExternalId = doc.ExternalId
+});
+
+// Print the documents contents
+Console.WriteLine(details.Payload);
 ```
