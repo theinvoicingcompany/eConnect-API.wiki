@@ -45,16 +45,40 @@ var myFilter = new GetDocumentsFiltersBase()
 ```
 Paging
 -----------
-This example shows how to download the next batch of documents
+This example shows how to download a batch of documents
 
 ```cs
-// Get second page
-var page2 = client.GetInboxDocuments(new GetInboxDocumentsFromEntity()
+string page = null;
+
+var inboxreq = new GetInboxDocumentsFromEntity()
 {
-    EntityId = "[Replace with EntityId]",
-    StartRowRange = page1.StartRowRange,
-    Limit = 1
-});
+	EntityId = "XCNL10019",
+	Filters = myFilter,
+	Limit = 5,
+	StartRowRange = page
+};
+
+do
+{
+	// Set next page start
+	inboxreq.StartRowRange = page;
+	// Get documents
+	var result = client.GetInboxDocuments(inboxreq);
+	// Save next page start
+	page = result.StartRowRange;
+	
+	if(result.Documents==null)
+		return;
+
+	foreach (var doc in result.Documents)
+	{
+		Console.WriteLine(doc.Subject);
+	}
+
+	Console.WriteLine("Press enter to load the next batch of {0} pages", inboxreq.Limit);
+	Console.ReadLine();
+
+} while (!string.IsNullOrEmpty(page));
 ```
 
 Get Inbox Document (details)
