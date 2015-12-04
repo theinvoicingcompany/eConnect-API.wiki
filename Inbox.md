@@ -30,7 +30,7 @@ Console.WriteLine(doc.ExternalId);
 Filtering
 -----------
 To only get the specific documents, it is important to specify the type of the document. This can be done with a filter.
-For periodicaly retrieving documents you can use a timespan. The From date should contain the To date of the last query done.
+For periodicaly retrieving documents you can use a timespan. The From date should contain the To date of the last query done or better the highest creation date of the documents retrieved last time .
 ```cs
 var myFilter = new GetDocumentsFiltersBase()
 {
