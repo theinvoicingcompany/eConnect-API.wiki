@@ -27,6 +27,22 @@ var doc = page1.Documents.First();
 Console.WriteLine(doc.ExternalId);
 ```
 
+Filtering
+-----------
+To only get the specific documents, it is important to specify the type of the document. This can be done with a filter.
+For periodicaly retrieving documents you can use a timespan. The From date should contain the To date of the last query done.
+```cs
+var myFilter = new GetDocumentsFiltersBase()
+{
+	CreatedDateTime = new TimeSpanFilter()
+	{
+		From = new DateTime(2014, 10, 8, 10, 0, 0),
+		To = DateTime.Now
+	},
+	MasterTemplateId = "GLDT9223370666504283001RA000000006DTP2000001"
+};
+
+```
 Paging
 -----------
 This example shows how to download the next batch of documents
