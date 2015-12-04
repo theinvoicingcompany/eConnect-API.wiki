@@ -38,8 +38,8 @@ var myFilter = new GetDocumentsFiltersBase()
 	{
 		From = new DateTime(2014, 10, 8, 10, 0, 0),
 		To = DateTime.Now
-	},
-	MasterTemplateId = "GLDT9223370666504283001RA000000006DTP2000001"
+	}, 
+	MasterTemplateId = "GLDT9223370666504283001RA000000006DTP2000001" // Factuur Invoice
 };
 
 ```
