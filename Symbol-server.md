@@ -3,7 +3,7 @@ Source is publicly available on symbolsource.org. Use this service to debug the 
 
 ## Symbol/source server URL
 
-http://srv.symbolsource.org/pdb/Public
+http://nuget.gw.symbolsource.org/Public/NuGet
 
 ## Configuring Visual Studio
 
@@ -25,7 +25,7 @@ Select a folder for the local symbol/source cache. You may experience silent fai
 Add symbol servers under “Symbol file (.pdb) locations”. Pay attention to the correct order, because some servers may contain symbols for the same binaries: with or without sources. We recommend the following setup:
 
 * http://referencesource.microsoft.com/symbols
-* http://srv.symbolsource.org/pdb/Public
+* http://nuget.gw.symbolsource.org/Public/NuGet
 * (other symbol servers with sources)
 * http://msdl.microsoft.com/download/symbols
 * (other symbol servers without sources)
