@@ -1,6 +1,6 @@
 The documents send to you, your company or a group can be retrieved in this API.
 
-Get Inbox Document**s**
+Get Inbox Document**s**  (Deprecated)
 -----------
 This example shows how to download the most last received document.
 
