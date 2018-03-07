@@ -2,7 +2,7 @@ Account
 =========
 
 
-Get Account Details
+Get Account Details (Deprecated)
 -----------
 Simpel flow demo: [GetAccountDetailsTests](https://github.com/johanschaeffer/eConnect-API/EConnectApiFlowTests/Api/Account/GetAccountDetailsTests.cs)
 
